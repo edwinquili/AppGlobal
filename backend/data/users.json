@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1759208971257",
+    "name": "Prueba",
+    "email": "prueba@example.com",
+    "password": "$2b$10$EP3tIxEjSnhzQYDikccnNOa5MMrE81piQ2KDRjhogt62EN4JwMLhe",
+    "createdAt": "2025-09-30T05:09:31.257Z",
+    "universidad": "Universidad Nacional",
+    "carrera": "Ingeniería en Sistemas",
+    "telefono": "+57 55 1234 5678"
+  },
+  {
+    "id": "1759294703828",
+    "name": "Edwin Quilindo",
+    "email": "edwin@gmail.com",
+    "password": "$2b$10$lubH3GewI0lQA/20CiX.ueTvtO27btnpM6svW5PUHwN..3gOamfxC",
+    "universidad": "Remington",
+    "carrera": "Tecnología",
+    "telefono": "3234455667",
+    "createdAt": "2025-10-01T04:58:23.828Z"
+  },
+  {
+    "id": "1759632573563",
+    "name": "prueba2",
+    "email": "prueba2@gmail.com",
+    "password": "$2b$10$yDeqCFycnUVE9xhV1nZF5uFwMyN/n7PTfHq1afTz9sxGle6ejoT3i",
+    "universidad": "nacional ",
+    "carrera": "ingeniería sistemas ",
+    "telefono": "322114455555",
+    "createdAt": "2025-10-05T02:49:33.564Z"
+  }
+]
